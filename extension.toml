@@ -1,0 +1,8 @@
+id = "amber-marsh-theme"
+name = "Amber Marsh Theme"
+version = "0.0.1"
+schema_version = 1
+authors = ["Wildfirebill"]
+description = "A amber marsh theme for Zed."
+repository = "https://github.com/example/amber-marsh-theme"
+themes = ["./themes/amber-marsh.json"]
